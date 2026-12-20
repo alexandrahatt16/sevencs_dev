@@ -1,0 +1,41 @@
+# Files that must NOT be uploaded to Cloudflare as public website assets.
+# Only index.html, styles.css and assets/ are part of the website.
+
+# Version control / tooling
+.git
+.github
+.gitignore
+.assetsignore
+.wrangler
+wrangler.jsonc
+wrangler.json
+wrangler.toml
+
+# Claude / editor config
+.claude
+.vscode
+.idea
+
+# Node / dev tooling
+node_modules
+tools
+package.json
+package-lock.json
+npm-debug.log*
+
+# Local secrets (never commit these, never serve them)
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+
+# Disposable files
+.tmp
+.DS_Store
+Thumbs.db
+
+# GitHub Pages only (kept in repo, not served by Cloudflare)
+CNAME
+
+# Docs
+*.md
