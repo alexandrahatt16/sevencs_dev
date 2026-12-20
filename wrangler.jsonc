@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sevencs-dev",
+  "compatibility_date": "2026-12-16",
+  "workers_dev": true,
+  "preview_urls": true,
+  "observability": { "enabled": true },
+  "assets": { "directory": "." },
+  "previews": {}
+}
