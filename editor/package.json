@@ -1,0 +1,21 @@
+{
+  "name": "sevencs-editor",
+  "version": "1.0.0",
+  "description": "Chat editor for sevencs.ch: Tone asks for changes, they are committed to the dev branch.",
+  "scripts": {
+    "check": "tsc",
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
+  },
+  "private": true,
+  "type": "module"
+}

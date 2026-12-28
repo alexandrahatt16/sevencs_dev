@@ -39,3 +39,6 @@ CNAME
 
 # Docs
 *.md
+
+# The chat editor is a separate Worker with its own login; never serve its code on the website
+editor
