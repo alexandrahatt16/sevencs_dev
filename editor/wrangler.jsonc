@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sevencs-editor",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-16",
+  "workers_dev": true,
+  // No per-version preview URLs: every way into the editor must go through the login.
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    // The Worker runs before every file is served, so the login check covers the page too.
+    "run_worker_first": true
+  },
+  // Keep variables set in the Cloudflare dashboard (ACCESS_TEAM_DOMAIN, ACCESS_AUD) on deploy.
+  "keep_vars": true,
+  "vars": {
+    "GITHUB_REPO": "alexandrahatt16/sevencs_dev",
+    "EDIT_BRANCH": "dev",
+    "PREVIEW_URL": "https://dev-sevencs-dev.alexandrahatteland.workers.dev/"
+  }
+  // Secrets (set in the dashboard, never in this file):
+  //   ANTHROPIC_API_KEY, GITHUB_TOKEN, ALLOWED_EMAILS
+}

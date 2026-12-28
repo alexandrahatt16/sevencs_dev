@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Sevencs – redigering</title>
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">Sevencs <span>redigering</span></div>
+    <div class="top__right">
+      <span class="who" id="who"></span>
+      <button type="button" class="btn btn--ghost" id="undoBtn" disabled>Angre siste endring</button>
+      <button type="button" class="btn btn--ghost" id="newChatBtn">Ny samtale</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="chat" aria-label="Samtale">
+      <div class="messages" id="messages" aria-live="polite">
+        <div class="msg msg--assistant">Hei! Skriv hva du vil endre på nettsiden, for eksempel «Endre telefonnummeret til Rune til 900 00 000» eller «Legg til en setning om Sveits i Om oss-teksten». Jeg viser deg endringen i forhåndsvisningen. Ingenting blir publisert før det er godkjent.</div>
+      </div>
+      <form class="composer" id="composer">
+        <textarea id="input" rows="3" maxlength="4000" placeholder="Skriv hva du vil endre …" required></textarea>
+        <button type="submit" class="btn" id="sendBtn">Send</button>
+      </form>
+      <p class="hint">Enter sender, Shift+Enter gir ny linje.</p>
+    </section>
+
+    <section class="preview" aria-label="Forhåndsvisning">
+      <div class="preview__bar">
+        <span id="previewStatus">Forhåndsvisning (testversjon)</span>
+        <span class="preview__actions">
+          <button type="button" class="btn btn--ghost btn--small" id="reloadBtn">Oppdater</button>
+          <a class="btn btn--ghost btn--small" id="openPreview" target="_blank" rel="noopener noreferrer">Åpne i ny fane</a>
+        </span>
+      </div>
+      <iframe id="previewFrame" title="Forhåndsvisning av nettsiden" referrerpolicy="no-referrer"></iframe>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
